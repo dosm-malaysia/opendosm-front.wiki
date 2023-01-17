@@ -6,13 +6,13 @@ This project is built using [NextJS](https://nextjs.org/), [TailwindCSS](https:/
 
 ## Table of Contents
 
-* Open Data Philosophy
+* [Open Data Philosophy](https://github.com/dosm-malaysia/aksara-front/wiki/Open-Data-Philosophy)
 * Development
   * Getting Started
   * Project Structure
 * How to Contribute
 
-### Message from Core Team
+## Message from Core Team
 
 OpenDOSM is a product that we wholeheartedly believe in, that can change Malaysia for the better. As more datasets & dashboards are made available over time, the value it brings to the nation grows nothing but exponential. 
 
