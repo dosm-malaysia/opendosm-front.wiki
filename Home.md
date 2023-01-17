@@ -11,7 +11,7 @@ This project is built using [NextJS](https://nextjs.org/), [TailwindCSS](https:/
   * [Getting Started](https://github.com/dosm-malaysia/aksara-front/wiki/Development#getting-started)
   * [Main Technologies](https://github.com/dosm-malaysia/aksara-front/wiki/Development#main-technologies)
   * [Project Structure](https://github.com/dosm-malaysia/aksara-front/wiki/Development#project-structure)
-  * [Naming Convention](https://github.com/dosm-malaysia/aksara-front/wiki/Development#naming-convention)
+  * [Naming Convention](https://github.com/dosm-malaysia/aksara-front/wiki/Development#naming-convention--style)
 * How to Contribute
 
 ## Message from Core Team
