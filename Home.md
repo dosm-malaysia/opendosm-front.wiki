@@ -7,9 +7,11 @@ This project is built using [NextJS](https://nextjs.org/), [TailwindCSS](https:/
 ## Table of Contents
 
 * [Open Data Philosophy](https://github.com/dosm-malaysia/aksara-front/wiki/Open-Data-Philosophy)
-* Development
-  * Getting Started
-  * Project Structure
+* [Development](https://github.com/dosm-malaysia/aksara-front/wiki/Development)
+  * [Getting Started](https://github.com/dosm-malaysia/aksara-front/wiki/Development#getting-started)
+  * [Main Technologies](https://github.com/dosm-malaysia/aksara-front/wiki/Development#main-technologies)
+  * [Project Structure](https://github.com/dosm-malaysia/aksara-front/wiki/Development#project-structure)
+  * [Naming Convention](https://github.com/dosm-malaysia/aksara-front/wiki/Development#naming-convention)
 * How to Contribute
 
 ## Message from Core Team
