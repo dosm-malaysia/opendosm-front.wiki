@@ -33,12 +33,28 @@ The following is how the project is structured along with a short explanation of
 | `styles`         | CSS folder. All CSS magic goes here.                                                                                                                                                                                                                            |
 
 
-## Naming Convention
+## Naming Convention & Style
 
-To ensure consistency in development, this codebase adopts the following naming conventions.
+To ensure consistency in development, this codebase adopts the following naming conventions. A clean codebase = happy developer.
 
-| Type      | Convention | Example        |
-|-----------|------------|----------------|
-| Component | Pascalcase | CovidDashboard |
-| Function  | Camelcase  | handleAdd      |
-| Variable  | Snakecase  | active_queries |
+| Type      | Convention | Example        | Lengths  |
+|-----------|------------|----------------|----------|
+| Component | Pascal case | CovidDashboard | 2-3 words |
+| Interface / Type | Pascal case | CovidDashboardProps | 2-4 words |
+| Function  | Camel case  | handleAdd      | 1-3 words |
+| Variable  | Snake case  | active_queries | 1-2 words |
+| Constants  | Upper case  | STATES | 1-2 words |
+
+The length of names should be short whenever possible! But not to the point it becomes hard to make sense. But you might be wondering, won't it be easier to get 'lost'? Not really.
+
+Given how the project is structured, its fairly easy to gain context of 'where' you are developing. With this, we can use short names to piece together what each variable, function represents. 
+```tsx
+// inflation-snapshot.tsx
+const InflationSnapshot: FunctionComponent = ({}) => {
+  const handleAdd = (option: OptionType) => {
+      return ...
+  };
+  return <></>
+}
+```
+In the above snippet, the `handleAdd` function indicates some sort of adding / concatenating logic. By itself, it is hard to make sense, but pairing it with the component name `InflationSnapshot`, you can easily make an inference that the function is adding a snapshot. Naturally, the larger the component, the harder it is for you to adhere to this convention and the more verbose your names have to be to provide clarity. If you find yourself reaching to this point, then you might want to consider splitting into multiple components OR abstract the logic into a _hook_
